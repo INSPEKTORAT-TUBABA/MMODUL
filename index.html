@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modul Digital SOP Administrasi Pemerintahan</title>
+<meta name="claude:search" content="Modul pembelajaran digital tentang Standar Operasional Prosedur (SOP) untuk aparatur sipil negara. Berisi peta modul per bidang dan jenjang jabatan, skrip video tutorial, simulasi keputusan, studi kasus, dan bank soal ala CAT dengan pembahasan. Mirip bahan ajar widyaiswara atau e-learning diklat.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<style>
+:root{--bg:#f5f7f8;--card:#fff;--ink:#14262b;--mute:#52666b;--line:#cfdadd;--acc:#0b6b63;--accbg:#dff1ee;--warn:#9a5b00;--warnbg:#fdf0d8;--bad:#a12b2b;--badbg:#fbe4e4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a1d;--card:#162529;--ink:#e6eff1;--mute:#9bb0b5;--line:#2a3f44;--acc:#5fd0c4;--accbg:#173a38;--warn:#f0b955;--warnbg:#3a2d12;--bad:#ff9a9a;--badbg:#3d1d1d}}
+:root[data-theme="dark"]{--bg:#0f1a1d;--card:#162529;--ink:#e6eff1;--mute:#9bb0b5;--line:#2a3f44;--acc:#5fd0c4;--accbg:#173a38;--warn:#f0b955;--warnbg:#3a2d12;--bad:#ff9a9a;--badbg:#3d1d1d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 56px}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.25;margin:0 0 .5em}
+h1{font-size:1.9rem}h2{font-size:1.35rem;margin-top:1.4em}h3{font-size:1.05rem}
+p{margin:.4em 0 .8em;max-width:70ch}
+.lead{color:var(--mute)}
+nav{display:flex;gap:6px;overflow-x:auto;border-bottom:2px solid var(--line);margin:18px 0}
+nav button{flex:none;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 12px;font:inherit;font-weight:600;color:var(--mute);cursor:pointer}
+nav button[aria-selected=true]{color:var(--acc);border-color:var(--acc)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section[hidden]{display:none}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 14px;font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.88rem}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:var(--accbg)}
+td.on{background:var(--accbg);outline:2px solid var(--acc);outline-offset:-2px}
+td[data-c]{cursor:pointer}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.btn{background:var(--acc);color:var(--bg);border:0;border-radius:6px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+.btn.alt{background:none;color:var(--acc);border:1px solid var(--acc)}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin:6px 0;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{background:var(--accbg);border-color:var(--acc)}.opt.no{background:var(--badbg);border-color:var(--bad)}
+.fb{border-left:4px solid var(--acc);background:var(--accbg);padding:8px 12px;margin:8px 0;border-radius:4px}
+.fb.w{border-color:var(--warn);background:var(--warnbg)}
+.note{font-size:.85rem;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Modul Digital SOP Administrasi Pemerintahan</h1>
+<p class="lead">Bahan belajar mandiri dan klasikal untuk ASN: peta modul per bidang dan jenjang, skrip video, simulasi keputusan, studi kasus, dan bank soal ala CAT. Pilih jenjang Anda, lalu jelajahi tab di bawah.</p>
+<div class="chips" id="jen" role="group" aria-label="Pilih jenjang"></div>
+<nav role="tablist" id="tabs"></nav>
+
+<section id="t0">
+<h2>Peta modul: bidang × jenjang</h2>
+<p>Klik sel untuk melihat sasaran belajarnya. Isi lengkap yang sudah dibangun dalam halaman ini adalah modul inti SOP yang berlaku lintas bidang; sel lain menjadi kerangka pengembangan.</p>
+<div class="wrap"><table id="mx"></table></div>
+<div class="box" id="mxd">Pilih salah satu sel pada tabel.</div>
+<h2>Alur belajar tiap modul</h2>
+<p>Video tutorial (±7 menit) → simulasi keputusan → studi kasus → kuis CAT → refleksi penerapan di unit kerja. Kelulusan: nilai kuis minimal 70 dan jawaban studi kasus memenuhi rubrik.</p>
+<p class="note">Dasar rujukan inti: Permenpan RB No. 35 Tahun 2012 tentang Pedoman Penyusunan SOP Administrasi Pemerintahan, UU No. 25 Tahun 2009 tentang Pelayanan Publik, dan UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan. Verifikasi selalu versi terbaru di JDIH sebelum dipakai di kelas.</p>
+</section>
+
+<section id="t1" hidden>
+<h2>Video tutorial: skrip dan storyboard</h2>
+<p>Tiga episode siap rekam. Satu episode cukup dengan layar presentasi, perekam layar, dan narator.</p>
+<div id="vid"></div>
+</section>
+
+<section id="t2" hidden>
+<h2>Simulasi keputusan</h2>
+<p>Anda petugas layanan. Pilih tindakan pada tiap situasi; skor menunjukkan kepatuhan Anda pada SOP dan mutu baku.</p>
+<div id="sim"></div>
+</section>
+
+<section id="t3" hidden>
+<h2>Studi kasus</h2>
+<div id="cs"></div>
+</section>
+
+<section id="t4" hidden>
+<h2>Bank soal CAT</h2>
+<div id="cat"></div>
+</section>
+</main>
+
+<script>
+var J=["Pelaksana","Pengawas","Administrator","Pimpinan Tinggi"],cur=0;
+var B=[["Pelayanan Publik","layanan perizinan di loket"],["Kepegawaian","usul kenaikan pangkat"],["Keuangan","pengajuan SPP hingga SPM"],["Perencanaan","penyusunan RKA"],["Umum dan Persuratan","tata naskah dan kearsipan"]];
+var V=["melaksanakan dan mendokumentasikan","mengawasi dan mengoreksi pelaksanaan","menyusun, mengevaluasi, dan merevisi","menetapkan dan mengintegrasikan lintas unit"];
+var Tabs=["Peta Modul","Video","Simulasi","Studi Kasus","CAT"];
+function $(i){return document.getElementById(i)}
+function tab(n){Tabs.forEach(function(_,i){$("t"+i).hidden=i!=n;$("tb"+i).setAttribute("aria-selected",i==n)})}
+Tabs.forEach(function(t,i){var b=document.createElement("button");b.id="tb"+i;b.textContent=t;b.setAttribute("role","tab");b.onclick=function(){tab(i)};$("tabs").appendChild(b)});
+function jen(){$("jen").innerHTML="";J.forEach(function(j,i){var b=document.createElement("button");b.className="chip";b.textContent=j;b.setAttribute("aria-pressed",i==cur);b.onclick=function(){cur=i;jen();cases();mx()};$("jen").appendChild(b)})}
+function mx(){var h="<tr><th>Bidang</th>"+J.map(function(j,i){return "<th>"+j+"</th>"}).join("")+"</tr>";
+B.forEach(function(b,r){h+="<tr><th>"+b[0]+"</th>"+J.map(function(j,c){return "<td data-c='"+r+"-"+c+"' "+(c==cur?"class='on'":"")+">"+V[c].split(" ")[0].replace(/^./,function(x){return x.toUpperCase()}).replace(/,$/,"")+" SOP "+b[1]+"</td>"}).join("")+"</tr>"});
+$("mx").innerHTML=h;
+[].forEach.call(document.querySelectorAll("td[data-c]"),function(td){td.onclick=function(){var p=td.dataset.c.split("-"),b=B[p[0]];
+$("mxd").innerHTML="<h3>"+b[0]+" — "+J[p[1]]+"</h3><p>Sasaran: peserta mampu "+V[p[1]]+" SOP "+b[1]+" sesuai mutu baku (kelengkapan, waktu, output).</p><p class='note'>Bahan ajar inti memakai modul lintas bidang di tab lain; contoh SOP bidang ini dipakai sebagai latihan.</p>"}})}
+var vids=[["Episode 1. Mengapa SOP penting","Pembuka: antrean layanan yang berbeda-beda hasilnya tergantung petugas. Definisi SOP AP, tujuan (konsistensi, akuntabilitas, perlindungan petugas), dan tiga contoh SOP di unit kerja.",["0:00–1:00 Hook: dua petugas, dua hasil berbeda | layar: adegan singkat","1:00–3:00 Definisi dan fungsi SOP | layar: infografis tiga fungsi","3:00–5:30 Contoh SOP nyata beserta mutu baku | layar: dokumen SOP disorot","5:30–7:00 Rangkuman dan pertanyaan refleksi | layar: tiga poin kunci"]],
+["Episode 2. Menyusun SOP dan flowchart","Komponen SOP: dasar hukum, keterkaitan, peralatan, kualifikasi pelaksana, peringatan, pencatatan dan pendataan. Cara membuat flowchart: pelaksana, kegiatan, mutu baku, keterangan.",["0:00–1:30 Anatomi dokumen SOP | layar: dokumen dengan label komponen","1:30–4:00 Demo flowchart langkah demi langkah | layar: perekaman layar","4:00–6:00 Menetapkan mutu baku dan waktu | layar: tabel contoh","6:00–7:00 Kesalahan umum dan cara menghindari | layar: daftar periksa"]],
+["Episode 3. Menerapkan dan mengevaluasi SOP","Sosialisasi, pemantauan, pencatatan penyimpangan, evaluasi berkala, dan revisi saat regulasi atau proses berubah.",["0:00–1:30 Sosialisasi yang efektif | layar: contoh jadwal","1:30–3:30 Memantau kepatuhan dengan daftar periksa | layar: formulir","3:30–5:30 Menangani penyimpangan dan usul revisi | layar: alur pelaporan","5:30–7:00 Penutup dan penugasan di unit kerja | layar: instruksi tugas"]]];
+$("vid").innerHTML=vids.map(function(v){return "<details><summary>"+v[0]+"</summary><p>"+v[1]+"</p><div class='wrap'><table><tr><th>Waktu, adegan, visual</th></tr>"+v[2].map(function(x){return "<tr><td>"+x+"</td></tr>"}).join("")+"</table></div></details>"}).join("");
+var S=[["Pemohon datang menjelang jam tutup dengan berkas kurang satu dokumen. Apa yang Anda lakukan?",["Terima berkas dan janji melengkapi nanti","Jelaskan dokumen yang kurang sesuai SOP, beri tanda terima pengembalian berkas, dan tawarkan jadwal kembali",  "Tolak tanpa penjelasan karena sudah tutup"],1,"Kelengkapan adalah mutu baku. Penjelasan tertulis menjaga hak pemohon dan akuntabilitas Anda."],
+["Atasan meminta berkas kenalannya didahulukan melewati antrean. Apa yang Anda lakukan?",["Turuti agar tidak berselisih","Sampaikan sopan bahwa urutan diatur SOP, tawarkan percepatan lewat jalur resmi bila ada, dan catat permintaan","Diam-diam proses dahulu lalu ubah tanggal"],1,"SOP melindungi petugas dari perlakuan tidak adil. Jangan mengubah catatan waktu."],
+["Anda melihat langkah SOP yang sudah tidak relevan karena sistem baru. Apa yang Anda lakukan?",["Lewati langkah itu sendiri","Tetap jalankan SOP dan usulkan revisi secara tertulis kepada atasan","Buat SOP versi pribadi"],1,"Penyimpangan sepihak merusak keseragaman. Perubahan ditempuh lewat revisi resmi."]];
+var si=0,ss=0;
+function sim(){var q=S[si];if(!q){$("sim").innerHTML="<div class='box'><h3>Skor: "+ss+" dari "+S.length+"</h3><p>"+(ss==S.length?"Sangat baik. Anda konsisten menjalankan SOP.":"Ulangi situasi yang keliru dan baca kembali Episode 1 dan 3.")+"</p><button class='btn' id='rs'>Ulangi simulasi</button></div>";$("rs").onclick=function(){si=0;ss=0;sim()};return}
+$("sim").innerHTML="<div class='box'><div class='bar'><i style='width:"+(si/S.length*100)+"%'></i></div><h3>Situasi "+(si+1)+" dari "+S.length+"</h3><p>"+q[0]+"</p><div id='so'></div><div id='sf'></div></div>";
+q[1].forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;b.onclick=function(){var ok=i==q[2];if(ok)ss++;[].forEach.call($("so").children,function(x,k){x.disabled=true;if(k==q[2])x.classList.add("ok")});if(!ok)b.classList.add("no");$("sf").innerHTML="<div class='fb "+(ok?"":"w")+"'>"+(ok?"Tepat. ":"Kurang tepat. ")+q[3]+"</div><button class='btn' id='nx'>Lanjut</button>";$("nx").onclick=function(){si++;sim()}};$("so").appendChild(b)})}
+sim();
+var C=[
+["Seorang pelaksana loket menerima berkas izin usaha tanpa memeriksa kelengkapan karena antrean panjang. Dua minggu kemudian berkas ditolak di tahap verifikasi dan pemohon mengeluh.",["Langkah SOP mana yang dilewati?","Apa dampaknya bagi pemohon dan unit?","Apa yang Anda lakukan jika menghadapi antrean panjang?"],"Rubrik: menyebut pemeriksaan kelengkapan, mengaitkan dengan mutu baku, mengusulkan solusi di dalam SOP."],
+["Tiga staf Anda memakai cara berbeda dalam menyusun usul kenaikan pangkat. Hasilnya, dua usul dikembalikan karena format tidak seragam.",["Apa temuan Anda sebagai pengawas?","Bagaimana Anda memastikan SOP dipahami semua staf?","Rancang daftar periksa pengawasan singkat."],"Rubrik: ada temuan faktual, ada rencana pembinaan, daftar periksa memuat indikator terukur."],
+["SOP pencairan belanja unit Anda memuat 14 langkah dengan tiga persetujuan berulang. Rata-rata proses 9 hari kerja, target 5 hari.",["Analisis langkah yang dapat disederhanakan.","Tetapkan mutu baku waktu yang realistis.","Susun rencana revisi dan sosialisasi."],"Rubrik: analisis berbasis data, tidak melanggar pengendalian internal, rencana revisi bertahap."],
+["Dua unit eselon II saling menolak berkas karena SOP keduanya saling bertentangan, sehingga layanan terpadu terhambat.",["Apa akar masalah tata kelola SOP?","Kebijakan apa yang Anda tetapkan untuk integrasi?","Bagaimana indikator keberhasilannya?"],"Rubrik: akar masalah sistemik, keputusan lintas unit yang jelas, indikator kinerja layanan."]];
+function cases(){var c=C[cur];$("cs").innerHTML="<p class='note'>Jenjang: "+J[cur]+"</p><div class='box'><p>"+c[0]+"</p></div><h3>Pertanyaan diskusi</h3><ol>"+c[1].map(function(x){return "<li>"+x+"</li>"}).join("")+"</ol><details><summary>Rubrik penilaian</summary><p>"+c[2]+"</p></details><textarea rows='5' style='width:100%;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px' placeholder='Tulis jawaban Anda di sini untuk dibahas bersama fasilitator.' aria-label='Jawaban studi kasus'></textarea>"}
+var Q=[["Menurut Permenpan RB No. 35 Tahun 2012, SOP adalah...",["Daftar nama pegawai dan tugasnya","Serangkaian instruksi tertulis yang dibakukan tentang proses kegiatan: bagaimana, kapan, di mana, dan oleh siapa","Laporan kinerja tahunan unit","Surat keputusan pembagian tugas"],1,"Inti SOP adalah pembakuan proses penyelenggaraan kegiatan."],
+["Berikut yang BUKAN komponen SOP adalah...",["Dasar hukum","Peralatan dan perlengkapan","Peringatan","Riwayat hidup pimpinan"],3,"Komponen: dasar hukum, keterkaitan, peralatan, kualifikasi pelaksana, peringatan, pencatatan dan pendataan."],
+["Tiga unsur mutu baku dalam flowchart SOP adalah...",["Kelengkapan, waktu, output","Biaya, jarak, jumlah staf","Jabatan, golongan, usia","Rapat, laporan, arsip"],0,"Mutu baku mencakup kelengkapan, waktu, dan output."],
+["Pada flowchart, simbol belah ketupat umumnya menandakan...",["Awal proses","Dokumen","Keputusan","Akhir proses"],2,"Belah ketupat adalah titik keputusan ya atau tidak."],
+["Pelaksana menemukan langkah SOP tidak sesuai kondisi lapangan. Tindakan terbaik...",["Mengubah langkah sendiri","Mengabaikan SOP","Tetap menjalankan SOP dan mengusulkan revisi tertulis","Menunggu pimpinan berganti"],2,"Perubahan SOP harus melalui mekanisme resmi."],
+["Peran utama pengawas dalam penerapan SOP adalah...",["Menyusun seluruh SOP organisasi","Memastikan kepatuhan pelaksanaan dan memberi umpan balik","Menetapkan anggaran","Mewakili unit di luar kantor"],1,"Pengawas memantau, mengoreksi, dan membina pelaksana."],
+["SOP sebaiknya dievaluasi...",["Hanya sekali saat dibuat","Berkala dan saat ada perubahan regulasi atau proses","Hanya jika ada pengaduan","Setiap pergantian staf"],1,"Evaluasi berkala menjaga SOP tetap relevan."],
+["Pimpinan tinggi memastikan SOP antarunit...",["Berbeda agar unik","Selaras, tidak tumpang tindih, dan terintegrasi lintas unit","Disusun oleh pihak ketiga tanpa pelibatan unit","Dirahasiakan dari publik"],1,"Integrasi lintas unit mencegah hambatan layanan."]];
+var qi=0,qs=0;
+function cat(){var q=Q[qi];if(!q){var n=Math.round(qs/Q.length*100);$("cat").innerHTML="<div class='box'><h3>Nilai Anda: "+n+"</h3><p>"+qs+" benar dari "+Q.length+" soal. "+(n>=70?"Memenuhi ambang kelulusan 70.":"Belum memenuhi ambang 70. Pelajari ulang video lalu coba lagi.")+"</p><button class='btn' id='rq'>Ulangi CAT</button></div>";$("rq").onclick=function(){qi=0;qs=0;cat()};return}
+$("cat").innerHTML="<div class='box'><div class='bar'><i style='width:"+(qi/Q.length*100)+"%'></i></div><p class='note'>Soal "+(qi+1)+" dari "+Q.length+"</p><h3>"+q[0]+"</h3><div id='co'></div><div id='cf'></div></div>";
+q[1].forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;b.onclick=function(){var ok=i==q[2];if(ok)qs++;[].forEach.call($("co").children,function(x,k){x.disabled=true;if(k==q[2])x.classList.add("ok")});if(!ok)b.classList.add("no");$("cf").innerHTML="<div class='fb "+(ok?"":"w")+"'>Pembahasan: "+q[3]+"</div><button class='btn' id='cn'>"+(qi==Q.length-1?"Lihat nilai":"Soal berikutnya")+"</button>";$("cn").onclick=function(){qi++;cat()}};$("co").appendChild(b)})}
+cat();jen();mx();cases();tab(0);
+</script>
+</body>
+</html>
